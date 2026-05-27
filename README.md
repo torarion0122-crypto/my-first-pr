@@ -2,7 +2,7 @@
 
 A simple calculator written in Python.
 
-## Fetures
+## Features
 
 - Addition
 - Subtraction
